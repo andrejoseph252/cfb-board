@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:48:47+00:00",
+ "updated": "2026-12-05T03:54:42+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -8,27 +8,11 @@
    "teams": [
     {
      "name": "New Mexico",
-     "p": 0.755
+     "p": 0.73
     },
     {
      "name": "North Dakota St.",
-     "p": 0.245
-    }
-   ],
-   "url": "https://kalshi.com/markets/kxncaafgame"
-  },
-  {
-   "source": "Kalshi",
-   "title": "Liberty wins",
-   "close": "2026-12-05T02:00:00Z",
-   "teams": [
-    {
-     "name": "Liberty",
-     "p": 0.815
-    },
-    {
-     "name": "Jacksonville St.",
-     "p": 0.185
+     "p": 0.27
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -40,11 +24,11 @@
    "teams": [
     {
      "name": "Tarleton St.",
-     "p": 0.685
+     "p": 0.695
     },
     {
      "name": "Montana",
-     "p": 0.325
+     "p": 0.305
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -76,7 +60,7 @@
     },
     {
      "name": "Northern Arizona",
-     "p": 0.25
+     "p": 0.26
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -104,7 +88,7 @@
    "teams": [
     {
      "name": "Austin Peay",
-     "p": 0.52
+     "p": 0.515
     },
     {
      "name": "Lamar",
@@ -124,7 +108,7 @@
     },
     {
      "name": "North Texas",
-     "p": 0.35
+     "p": 0.355
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -136,7 +120,7 @@
    "teams": [
     {
      "name": "Montana St.",
-     "p": 0.895
+     "p": 0.905
     },
     {
      "name": "Harvard",
@@ -152,11 +136,11 @@
    "teams": [
     {
      "name": "Stephen F. Austin",
-     "p": 0.875
+     "p": 0.865
     },
     {
      "name": "Lehigh",
-     "p": 0.135
+     "p": 0.125
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -172,7 +156,7 @@
     },
     {
      "name": "Tennessee Tech",
-     "p": 0.21
+     "p": 0.215
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -195,32 +179,16 @@
   },
   {
    "source": "Kalshi",
-   "title": "Louisiana Tech wins",
-   "close": "2026-12-05T03:00:00Z",
-   "teams": [
-    {
-     "name": "Louisiana Tech",
-     "p": 0.385
-    },
-    {
-     "name": "Georgia Southern",
-     "p": 0.615
-    }
-   ],
-   "url": "https://kalshi.com/markets/kxncaafgame"
-  },
-  {
-   "source": "Kalshi",
    "title": "Navy wins",
    "close": "2026-12-12T23:00:00Z",
    "teams": [
     {
      "name": "Navy",
-     "p": 0.485
+     "p": 0.475
     },
     {
      "name": "Army",
-     "p": 0.525
+     "p": 0.545
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -264,11 +232,11 @@
    "teams": [
     {
      "name": "Utah",
-     "p": 0.525
+     "p": 0.135
     },
     {
      "name": "Texas Tech",
-     "p": 0.485
+     "p": 0.865
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -280,11 +248,11 @@
    "teams": [
     {
      "name": "San Diego St.",
-     "p": 0.125
+     "p": 0.005
     },
     {
      "name": "Boise St.",
-     "p": 0.875
+     "p": 0.995
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -296,7 +264,7 @@
    "teams": [
     {
      "name": "Prairie View A&M",
-     "p": 0.535
+     "p": 0.545
     },
     {
      "name": "Alabama A&M",
