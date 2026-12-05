@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:58:14+00:00",
+ "updated": "2026-12-05T21:40:39+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -8,11 +8,11 @@
    "teams": [
     {
      "name": "Tarleton St.",
-     "p": 0.675
+     "p": 0.455
     },
     {
      "name": "Montana",
-     "p": 0.325
+     "p": 0.56
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -24,7 +24,7 @@
    "teams": [
     {
      "name": "UCLA",
-     "p": 0.135
+     "p": 0.145
     },
     {
      "name": "Indiana",
@@ -56,11 +56,11 @@
    "teams": [
     {
      "name": "Weber St.",
-     "p": 0.085
+     "p": 0.045
     },
     {
      "name": "South Dakota St.",
-     "p": 0.915
+     "p": 0.955
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -72,11 +72,11 @@
    "teams": [
     {
      "name": "Austin Peay",
-     "p": 0.645
+     "p": 0.395
     },
     {
      "name": "Lamar",
-     "p": 0.345
+     "p": 0.615
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -104,11 +104,11 @@
    "teams": [
     {
      "name": "Montana St.",
-     "p": 0.985
+     "p": 0.955
     },
     {
      "name": "Harvard",
-     "p": 0.015
+     "p": 0.045
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -120,11 +120,11 @@
    "teams": [
     {
      "name": "Stephen F. Austin",
-     "p": 0.985
+     "p": 0.995
     },
     {
      "name": "Lehigh",
-     "p": 0.025
+     "p": 0.005
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -136,11 +136,11 @@
    "teams": [
     {
      "name": "Navy",
-     "p": 0.47
+     "p": 0.485
     },
     {
      "name": "Army",
-     "p": 0.535
+     "p": 0.515
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -152,11 +152,11 @@
    "teams": [
     {
      "name": "Georgia",
-     "p": 0.735
+     "p": 0.885
     },
     {
      "name": "Texas",
-     "p": 0.275
+     "p": 0.115
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -168,11 +168,11 @@
    "teams": [
     {
      "name": "Prairie View A&M",
-     "p": 0.335
+     "p": 0.095
     },
     {
      "name": "Alabama A&M",
-     "p": 0.665
+     "p": 0.905
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
