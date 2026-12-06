@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-06T06:43:02+00:00",
+ "updated": "2026-12-06T11:00:17+00:00",
  "kalshi": [
+  {
+   "source": "Kalshi",
+   "title": "Stephen F. Austin wins",
+   "close": "2026-12-12T23:00:00Z",
+   "teams": [
+    {
+     "name": "Stephen F. Austin",
+     "p": 0.795
+    },
+    {
+     "name": "Austin Peay",
+     "p": 0.16
+    }
+   ],
+   "url": "https://kalshi.com/markets/kxncaafgame"
+  },
+  {
+   "source": "Kalshi",
+   "title": "Youngstown St. wins",
+   "close": "2026-12-12T20:00:00Z",
+   "teams": [
+    {
+     "name": "Youngstown St.",
+     "p": 0.18
+    },
+    {
+     "name": "South Dakota St.",
+     "p": 0.815
+    }
+   ],
+   "url": "https://kalshi.com/markets/kxncaafgame"
+  },
   {
    "source": "Kalshi",
    "title": "Montana St. wins",
@@ -8,11 +40,27 @@
    "teams": [
     {
      "name": "Montana St.",
-     "p": 0.715
+     "p": 0.63
     },
     {
      "name": "Mercer",
-     "p": 0.275
+     "p": 0.345
+    }
+   ],
+   "url": "https://kalshi.com/markets/kxncaafgame"
+  },
+  {
+   "source": "Kalshi",
+   "title": "South Carolina St. wins",
+   "close": "2026-12-12T20:00:00Z",
+   "teams": [
+    {
+     "name": "South Carolina St.",
+     "p": 0.615
+    },
+    {
+     "name": "Prairie View A&M",
+     "p": 0.385
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
