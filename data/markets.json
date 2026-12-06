@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:00:17+00:00",
+ "updated": "2026-12-06T19:33:00+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -8,11 +8,11 @@
    "teams": [
     {
      "name": "Stephen F. Austin",
-     "p": 0.795
+     "p": 0.85
     },
     {
      "name": "Austin Peay",
-     "p": 0.16
+     "p": 0.15
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -24,11 +24,11 @@
    "teams": [
     {
      "name": "Youngstown St.",
-     "p": 0.18
+     "p": 0.34
     },
     {
      "name": "South Dakota St.",
-     "p": 0.815
+     "p": 0.66
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -40,11 +40,11 @@
    "teams": [
     {
      "name": "Montana St.",
-     "p": 0.63
+     "p": 0.735
     },
     {
      "name": "Mercer",
-     "p": 0.345
+     "p": 0.235
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -56,11 +56,11 @@
    "teams": [
     {
      "name": "South Carolina St.",
-     "p": 0.615
+     "p": 0.64
     },
     {
      "name": "Prairie View A&M",
-     "p": 0.385
+     "p": 0.39
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -72,11 +72,11 @@
    "teams": [
     {
      "name": "Navy",
-     "p": 0.495
+     "p": 0.49
     },
     {
      "name": "Army",
-     "p": 0.505
+     "p": 0.515
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
