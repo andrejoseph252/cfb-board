@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:46:42+00:00",
+ "updated": "2026-12-17T01:09:45+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -12,7 +12,7 @@
     },
     {
      "name": "South Dakota",
-     "p": 0.245
+     "p": 0.235
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -24,11 +24,11 @@
    "teams": [
     {
      "name": "Stephen F. Austin",
-     "p": 0.265
+     "p": 0.285
     },
     {
      "name": "Montana St.",
-     "p": 0.735
+     "p": 0.715
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -40,11 +40,11 @@
    "teams": [
     {
      "name": "South Alabama",
-     "p": 0.395
+     "p": 0.325
     },
     {
      "name": "Fresno St.",
-     "p": 0.605
+     "p": 0.675
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -104,11 +104,11 @@
    "teams": [
     {
      "name": "Wisconsin",
-     "p": 0.355
+     "p": 0.38
     },
     {
      "name": "Oklahoma",
-     "p": 0.655
+     "p": 0.62
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -120,11 +120,11 @@
    "teams": [
     {
      "name": "Missouri",
-     "p": 0.595
+     "p": 0.58
     },
     {
      "name": "Baylor",
-     "p": 0.41
+     "p": 0.42
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -140,7 +140,7 @@
     },
     {
      "name": "Ole Miss",
-     "p": 0.485
+     "p": 0.47
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -152,11 +152,11 @@
    "teams": [
     {
      "name": "UCLA",
-     "p": 0.655
+     "p": 0.665
     },
     {
      "name": "SMU",
-     "p": 0.345
+     "p": 0.33
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -188,7 +188,7 @@
     },
     {
      "name": "Penn St.",
-     "p": 0.415
+     "p": 0.42
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -204,7 +204,7 @@
     },
     {
      "name": "Auburn",
-     "p": 0.735
+     "p": 0.745
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -232,7 +232,7 @@
    "teams": [
     {
      "name": "Oklahoma St.",
-     "p": 0.435
+     "p": 0.44
     },
     {
      "name": "Clemson",
@@ -248,7 +248,7 @@
    "teams": [
     {
      "name": "South Carolina",
-     "p": 0.845
+     "p": 0.84
     },
     {
      "name": "East Carolina",
@@ -280,11 +280,11 @@
    "teams": [
     {
      "name": "Virginia Tech",
-     "p": 0.595
+     "p": 0.59
     },
     {
      "name": "Army",
-     "p": 0.395
+     "p": 0.405
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -296,7 +296,7 @@
    "teams": [
     {
      "name": "UCF",
-     "p": 0.595
+     "p": 0.6
     },
     {
      "name": "Minnesota",
@@ -316,7 +316,7 @@
     },
     {
      "name": "Central Michigan",
-     "p": 0.38
+     "p": 0.375
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -344,11 +344,11 @@
    "teams": [
     {
      "name": "Pittsburgh",
-     "p": 0.355
+     "p": 0.35
     },
     {
      "name": "James Madison",
-     "p": 0.645
+     "p": 0.65
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -360,11 +360,11 @@
    "teams": [
     {
      "name": "Virginia",
-     "p": 0.47
+     "p": 0.465
     },
     {
      "name": "Northwestern",
-     "p": 0.53
+     "p": 0.535
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -376,7 +376,7 @@
    "teams": [
     {
      "name": "UNLV",
-     "p": 0.55
+     "p": 0.56
     },
     {
      "name": "San Diego St.",
@@ -408,11 +408,11 @@
    "teams": [
     {
      "name": "New Mexico",
-     "p": 0.425
+     "p": 0.415
     },
     {
      "name": "Liberty",
-     "p": 0.57
+     "p": 0.58
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -440,11 +440,11 @@
    "teams": [
     {
      "name": "UTSA",
-     "p": 0.285
+     "p": 0.255
     },
     {
      "name": "Air Force",
-     "p": 0.72
+     "p": 0.735
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -456,11 +456,11 @@
    "teams": [
     {
      "name": "Louisiana",
-     "p": 0.55
+     "p": 0.585
     },
     {
      "name": "Jacksonville St.",
-     "p": 0.45
+     "p": 0.42
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -488,11 +488,11 @@
    "teams": [
     {
      "name": "Toledo",
-     "p": 0.21
+     "p": 0.215
     },
     {
      "name": "Georgia Southern",
-     "p": 0.795
+     "p": 0.785
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -504,11 +504,11 @@
    "teams": [
     {
      "name": "Miami (OH)",
-     "p": 0.42
+     "p": 0.43
     },
     {
      "name": "Delaware",
-     "p": 0.565
+     "p": 0.57
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -524,7 +524,7 @@
     },
     {
      "name": "Texas St.",
-     "p": 0.795
+     "p": 0.79
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -568,11 +568,11 @@
    "teams": [
     {
      "name": "Florida Atlantic",
-     "p": 0.455
+     "p": 0.465
     },
     {
      "name": "UConn",
-     "p": 0.54
+     "p": 0.535
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -584,11 +584,11 @@
    "teams": [
     {
      "name": "Texas Tech",
-     "p": 0.255
+     "p": 0.25
     },
     {
      "name": "Miami (FL)",
-     "p": 0.745
+     "p": 0.75
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -616,11 +616,11 @@
    "teams": [
     {
      "name": "Tennessee",
-     "p": 0.655
+     "p": 0.645
     },
     {
      "name": "Iowa",
-     "p": 0.35
+     "p": 0.355
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -632,11 +632,11 @@
    "teams": [
     {
      "name": "Indiana",
-     "p": 0.515
+     "p": 0.525
     },
     {
      "name": "BYU",
-     "p": 0.485
+     "p": 0.475
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
