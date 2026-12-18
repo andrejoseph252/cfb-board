@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:28:53+00:00",
+ "updated": "2026-12-18T20:11:19+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -56,11 +56,11 @@
    "teams": [
     {
      "name": "Ohio",
-     "p": 0.215
+     "p": 0.22
     },
     {
      "name": "North Dakota St.",
-     "p": 0.785
+     "p": 0.77
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -76,7 +76,7 @@
     },
     {
      "name": "Louisiana Tech",
-     "p": 0.25
+     "p": 0.26
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -88,11 +88,11 @@
    "teams": [
     {
      "name": "Wisconsin",
-     "p": 0.395
+     "p": 0.39
     },
     {
      "name": "Oklahoma",
-     "p": 0.605
+     "p": 0.61
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -104,11 +104,11 @@
    "teams": [
     {
      "name": "Missouri",
-     "p": 0.57
+     "p": 0.575
     },
     {
      "name": "Baylor",
-     "p": 0.43
+     "p": 0.425
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -124,7 +124,7 @@
     },
     {
      "name": "Ole Miss",
-     "p": 0.49
+     "p": 0.48
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -168,7 +168,7 @@
    "teams": [
     {
      "name": "Kentucky",
-     "p": 0.585
+     "p": 0.595
     },
     {
      "name": "Penn St.",
@@ -184,7 +184,7 @@
    "teams": [
     {
      "name": "Louisville",
-     "p": 0.265
+     "p": 0.27
     },
     {
      "name": "Auburn",
@@ -248,11 +248,11 @@
    "teams": [
     {
      "name": "Duke",
-     "p": 0.345
+     "p": 0.34
     },
     {
      "name": "Arizona",
-     "p": 0.65
+     "p": 0.665
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -264,7 +264,7 @@
    "teams": [
     {
      "name": "Virginia Tech",
-     "p": 0.56
+     "p": 0.555
     },
     {
      "name": "Army",
@@ -280,11 +280,11 @@
    "teams": [
     {
      "name": "UCF",
-     "p": 0.585
+     "p": 0.58
     },
     {
      "name": "Minnesota",
-     "p": 0.41
+     "p": 0.405
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -312,11 +312,11 @@
    "teams": [
     {
      "name": "North Carolina",
-     "p": 0.66
+     "p": 0.665
     },
     {
      "name": "Illinois",
-     "p": 0.325
+     "p": 0.33
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -332,7 +332,7 @@
     },
     {
      "name": "James Madison",
-     "p": 0.67
+     "p": 0.675
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -344,11 +344,11 @@
    "teams": [
     {
      "name": "Virginia",
-     "p": 0.455
+     "p": 0.44
     },
     {
      "name": "Northwestern",
-     "p": 0.55
+     "p": 0.555
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -364,7 +364,7 @@
     },
     {
      "name": "San Diego St.",
-     "p": 0.45
+     "p": 0.455
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -392,7 +392,7 @@
    "teams": [
     {
      "name": "New Mexico",
-     "p": 0.42
+     "p": 0.415
     },
     {
      "name": "Liberty",
@@ -412,7 +412,7 @@
     },
     {
      "name": "Oregon St.",
-     "p": 0.555
+     "p": 0.565
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -460,7 +460,7 @@
     },
     {
      "name": "Arizona St.",
-     "p": 0.27
+     "p": 0.265
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -472,11 +472,11 @@
    "teams": [
     {
      "name": "Toledo",
-     "p": 0.21
+     "p": 0.22
     },
     {
      "name": "Georgia Southern",
-     "p": 0.79
+     "p": 0.78
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -488,11 +488,11 @@
    "teams": [
     {
      "name": "Miami (OH)",
-     "p": 0.415
+     "p": 0.42
     },
     {
      "name": "Delaware",
-     "p": 0.58
+     "p": 0.575
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -520,11 +520,11 @@
    "teams": [
     {
      "name": "Middle Tennessee",
-     "p": 0.305
+     "p": 0.295
     },
     {
      "name": "Appalachian St.",
-     "p": 0.685
+     "p": 0.695
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -536,27 +536,11 @@
    "teams": [
     {
      "name": "Cincinnati",
-     "p": 0.155
+     "p": 0.135
     },
     {
      "name": "Alabama",
-     "p": 0.845
-    }
-   ],
-   "url": "https://kalshi.com/markets/kxncaafgame"
-  },
-  {
-   "source": "Kalshi",
-   "title": "Florida Atlantic wins",
-   "close": "2026-12-18T19:00:00Z",
-   "teams": [
-    {
-     "name": "Florida Atlantic",
-     "p": 0.485
-    },
-    {
-     "name": "UConn",
-     "p": 0.515
+     "p": 0.865
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -568,11 +552,11 @@
    "teams": [
     {
      "name": "Texas Tech",
-     "p": 0.305
+     "p": 0.285
     },
     {
      "name": "Miami (FL)",
-     "p": 0.705
+     "p": 0.715
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -616,7 +600,7 @@
    "teams": [
     {
      "name": "Indiana",
-     "p": 0.535
+     "p": 0.515
     },
     {
      "name": "BYU",
