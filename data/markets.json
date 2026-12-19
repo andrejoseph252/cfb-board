@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-19T22:37:01+00:00",
+ "updated": "2026-12-19T23:54:09+00:00",
  "kalshi": [
+  {
+   "source": "Kalshi",
+   "title": "Notre Dame wins",
+   "close": "2027-01-01T20:00:00Z",
+   "teams": [
+    {
+     "name": "Notre Dame",
+     "p": 0.775
+    },
+    {
+     "name": "Iowa",
+     "p": 0.23
+    }
+   ],
+   "url": "https://kalshi.com/markets/kxncaafgame"
+  },
   {
    "source": "Kalshi",
    "title": "Georgia wins",
@@ -24,11 +40,11 @@
    "teams": [
     {
      "name": "South Dakota St.",
-     "p": 0.975
+     "p": 0.995
     },
     {
      "name": "South Dakota",
-     "p": 0.025
+     "p": 0.005
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -40,11 +56,11 @@
    "teams": [
     {
      "name": "Stephen F. Austin",
-     "p": 0.265
+     "p": 0.245
     },
     {
      "name": "Montana St.",
-     "p": 0.735
+     "p": 0.755
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -104,7 +120,7 @@
    "teams": [
     {
      "name": "Wisconsin",
-     "p": 0.41
+     "p": 0.405
     },
     {
      "name": "Oklahoma",
@@ -168,7 +184,7 @@
    "teams": [
     {
      "name": "Nebraska",
-     "p": 0.43
+     "p": 0.425
     },
     {
      "name": "Florida",
@@ -232,7 +248,7 @@
    "teams": [
     {
      "name": "Oklahoma St.",
-     "p": 0.43
+     "p": 0.44
     },
     {
      "name": "Clemson",
@@ -268,7 +284,7 @@
     },
     {
      "name": "Arizona",
-     "p": 0.65
+     "p": 0.645
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -328,7 +344,7 @@
    "teams": [
     {
      "name": "North Carolina",
-     "p": 0.665
+     "p": 0.675
     },
     {
      "name": "Illinois",
@@ -408,7 +424,7 @@
    "teams": [
     {
      "name": "New Mexico",
-     "p": 0.4
+     "p": 0.405
     },
     {
      "name": "Liberty",
@@ -444,7 +460,7 @@
     },
     {
      "name": "Air Force",
-     "p": 0.74
+     "p": 0.745
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -488,7 +504,7 @@
    "teams": [
     {
      "name": "Toledo",
-     "p": 0.21
+     "p": 0.22
     },
     {
      "name": "Georgia Southern",
@@ -520,7 +536,7 @@
    "teams": [
     {
      "name": "Western Michigan",
-     "p": 0.185
+     "p": 0.195
     },
     {
      "name": "Texas St.",
@@ -536,11 +552,11 @@
    "teams": [
     {
      "name": "Middle Tennessee",
-     "p": 0.29
+     "p": 0.285
     },
     {
      "name": "Appalachian St.",
-     "p": 0.715
+     "p": 0.71
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
