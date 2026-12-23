@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:47:19+00:00",
+ "updated": "2026-12-23T11:53:35+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -40,7 +40,7 @@
    "teams": [
     {
      "name": "Wake Forest",
-     "p": 0.39
+     "p": 0.395
     },
     {
      "name": "Texas",
@@ -56,7 +56,7 @@
    "teams": [
     {
      "name": "Notre Dame",
-     "p": 0.76
+     "p": 0.765
     },
     {
      "name": "Iowa",
@@ -88,7 +88,7 @@
    "teams": [
     {
      "name": "LSU",
-     "p": 0.71
+     "p": 0.715
     },
     {
      "name": "Iowa St.",
@@ -104,7 +104,7 @@
    "teams": [
     {
      "name": "Ohio",
-     "p": 0.22
+     "p": 0.225
     },
     {
      "name": "North Dakota St.",
@@ -184,7 +184,7 @@
    "teams": [
     {
      "name": "UCLA",
-     "p": 0.64
+     "p": 0.645
     },
     {
      "name": "SMU",
@@ -248,7 +248,7 @@
    "teams": [
     {
      "name": "Oregon",
-     "p": 0.6
+     "p": 0.61
     },
     {
      "name": "Houston",
@@ -264,11 +264,11 @@
    "teams": [
     {
      "name": "Oklahoma St.",
-     "p": 0.46
+     "p": 0.455
     },
     {
      "name": "Clemson",
-     "p": 0.545
+     "p": 0.555
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -280,11 +280,11 @@
    "teams": [
     {
      "name": "South Carolina",
-     "p": 0.84
+     "p": 0.845
     },
     {
      "name": "East Carolina",
-     "p": 0.16
+     "p": 0.155
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -312,7 +312,7 @@
    "teams": [
     {
      "name": "Virginia Tech",
-     "p": 0.555
+     "p": 0.545
     },
     {
      "name": "Army",
@@ -392,7 +392,7 @@
    "teams": [
     {
      "name": "Virginia",
-     "p": 0.44
+     "p": 0.445
     },
     {
      "name": "Northwestern",
@@ -444,7 +444,7 @@
     },
     {
      "name": "Liberty",
-     "p": 0.595
+     "p": 0.605
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -488,27 +488,11 @@
    "teams": [
     {
      "name": "Louisiana",
-     "p": 0.595
+     "p": 0.605
     },
     {
      "name": "Jacksonville St.",
-     "p": 0.415
-    }
-   ],
-   "url": "https://kalshi.com/markets/kxncaafgame"
-  },
-  {
-   "source": "Kalshi",
-   "title": "Washington wins",
-   "close": "2026-12-23T04:30:00Z",
-   "teams": [
-    {
-     "name": "Washington",
-     "p": 0.985
-    },
-    {
-     "name": "Arizona St.",
-     "p": 0.015
+     "p": 0.395
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
