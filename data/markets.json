@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:36:39+00:00",
+ "updated": "2026-12-25T16:54:21+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -44,7 +44,7 @@
     },
     {
      "name": "Texas",
-     "p": 0.615
+     "p": 0.61
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -72,7 +72,7 @@
    "teams": [
     {
      "name": "Georgia",
-     "p": 0.875
+     "p": 0.865
     },
     {
      "name": "BYU",
@@ -152,11 +152,11 @@
    "teams": [
     {
      "name": "Missouri",
-     "p": 0.585
+     "p": 0.595
     },
     {
      "name": "Baylor",
-     "p": 0.41
+     "p": 0.415
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -168,11 +168,11 @@
    "teams": [
     {
      "name": "USC",
-     "p": 0.525
+     "p": 0.535
     },
     {
      "name": "Ole Miss",
-     "p": 0.47
+     "p": 0.475
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -184,11 +184,11 @@
    "teams": [
     {
      "name": "UCLA",
-     "p": 0.655
+     "p": 0.665
     },
     {
      "name": "SMU",
-     "p": 0.35
+     "p": 0.345
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -220,7 +220,7 @@
     },
     {
      "name": "Penn St.",
-     "p": 0.395
+     "p": 0.39
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -232,7 +232,7 @@
    "teams": [
     {
      "name": "Louisville",
-     "p": 0.265
+     "p": 0.275
     },
     {
      "name": "Auburn",
@@ -248,11 +248,11 @@
    "teams": [
     {
      "name": "Oregon",
-     "p": 0.6
+     "p": 0.595
     },
     {
      "name": "Houston",
-     "p": 0.405
+     "p": 0.415
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -312,7 +312,7 @@
    "teams": [
     {
      "name": "Virginia Tech",
-     "p": 0.525
+     "p": 0.535
     },
     {
      "name": "Army",
@@ -344,7 +344,7 @@
    "teams": [
     {
      "name": "Marshall",
-     "p": 0.62
+     "p": 0.625
     },
     {
      "name": "Central Michigan",
@@ -360,11 +360,11 @@
    "teams": [
     {
      "name": "North Carolina",
-     "p": 0.715
+     "p": 0.725
     },
     {
      "name": "Illinois",
-     "p": 0.285
+     "p": 0.28
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -392,11 +392,11 @@
    "teams": [
     {
      "name": "Virginia",
-     "p": 0.455
+     "p": 0.445
     },
     {
      "name": "Northwestern",
-     "p": 0.545
+     "p": 0.565
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
