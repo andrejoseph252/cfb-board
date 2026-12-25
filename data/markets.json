@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:54:21+00:00",
+ "updated": "2026-12-25T21:42:39+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -8,7 +8,7 @@
    "teams": [
     {
      "name": "Utah",
-     "p": 0.495
+     "p": 0.49
     },
     {
      "name": "Miami (FL)",
@@ -44,7 +44,7 @@
     },
     {
      "name": "Texas",
-     "p": 0.61
+     "p": 0.615
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -136,11 +136,11 @@
    "teams": [
     {
      "name": "Wisconsin",
-     "p": 0.405
+     "p": 0.395
     },
     {
      "name": "Oklahoma",
-     "p": 0.595
+     "p": 0.59
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -156,7 +156,7 @@
     },
     {
      "name": "Baylor",
-     "p": 0.415
+     "p": 0.41
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -216,11 +216,11 @@
    "teams": [
     {
      "name": "Kentucky",
-     "p": 0.605
+     "p": 0.615
     },
     {
      "name": "Penn St.",
-     "p": 0.39
+     "p": 0.385
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -232,7 +232,7 @@
    "teams": [
     {
      "name": "Louisville",
-     "p": 0.275
+     "p": 0.265
     },
     {
      "name": "Auburn",
@@ -252,7 +252,7 @@
     },
     {
      "name": "Houston",
-     "p": 0.415
+     "p": 0.405
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -328,7 +328,7 @@
    "teams": [
     {
      "name": "UCF",
-     "p": 0.605
+     "p": 0.61
     },
     {
      "name": "Minnesota",
@@ -360,11 +360,11 @@
    "teams": [
     {
      "name": "North Carolina",
-     "p": 0.725
+     "p": 0.715
     },
     {
      "name": "Illinois",
-     "p": 0.28
+     "p": 0.285
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -376,7 +376,7 @@
    "teams": [
     {
      "name": "Pittsburgh",
-     "p": 0.325
+     "p": 0.32
     },
     {
      "name": "James Madison",
@@ -392,7 +392,7 @@
    "teams": [
     {
      "name": "Virginia",
-     "p": 0.445
+     "p": 0.435
     },
     {
      "name": "Northwestern",
