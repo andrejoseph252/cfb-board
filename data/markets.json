@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:52:34+00:00",
+ "updated": "2026-12-27T02:58:39+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -8,11 +8,11 @@
    "teams": [
     {
      "name": "Utah",
-     "p": 0.495
+     "p": 0.485
     },
     {
      "name": "Miami (FL)",
-     "p": 0.515
+     "p": 0.525
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -108,7 +108,7 @@
     },
     {
      "name": "North Dakota St.",
-     "p": 0.77
+     "p": 0.775
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -136,7 +136,7 @@
    "teams": [
     {
      "name": "Wisconsin",
-     "p": 0.425
+     "p": 0.42
     },
     {
      "name": "Oklahoma",
@@ -312,7 +312,7 @@
    "teams": [
     {
      "name": "Virginia Tech",
-     "p": 0.515
+     "p": 0.51
     },
     {
      "name": "Army",
@@ -328,27 +328,11 @@
    "teams": [
     {
      "name": "UCF",
-     "p": 0.815
+     "p": 0.975
     },
     {
      "name": "Minnesota",
-     "p": 0.185
-    }
-   ],
-   "url": "https://kalshi.com/markets/kxncaafgame"
-  },
-  {
-   "source": "Kalshi",
-   "title": "Marshall wins",
-   "close": "2026-12-27T01:30:00Z",
-   "teams": [
-    {
-     "name": "Marshall",
-     "p": 0.995
-    },
-    {
-     "name": "Central Michigan",
-     "p": 0.005
+     "p": 0.025
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
