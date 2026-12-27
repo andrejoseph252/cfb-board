@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:46:13+00:00",
+ "updated": "2026-12-27T11:42:24+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -120,7 +120,7 @@
    "teams": [
     {
      "name": "Memphis",
-     "p": 0.755
+     "p": 0.75
     },
     {
      "name": "Louisiana Tech",
@@ -172,7 +172,7 @@
     },
     {
      "name": "Ole Miss",
-     "p": 0.47
+     "p": 0.465
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -204,7 +204,7 @@
     },
     {
      "name": "Florida",
-     "p": 0.575
+     "p": 0.57
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -232,7 +232,7 @@
    "teams": [
     {
      "name": "Louisville",
-     "p": 0.265
+     "p": 0.27
     },
     {
      "name": "Auburn",
@@ -296,7 +296,7 @@
    "teams": [
     {
      "name": "Duke",
-     "p": 0.295
+     "p": 0.3
     },
     {
      "name": "Arizona",
