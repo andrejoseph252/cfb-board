@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:42:24+00:00",
+ "updated": "2026-12-27T16:42:01+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -12,7 +12,7 @@
     },
     {
      "name": "Miami (FL)",
-     "p": 0.515
+     "p": 0.525
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -44,7 +44,7 @@
     },
     {
      "name": "Texas",
-     "p": 0.605
+     "p": 0.615
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -120,11 +120,11 @@
    "teams": [
     {
      "name": "Memphis",
-     "p": 0.75
+     "p": 0.76
     },
     {
      "name": "Louisiana Tech",
-     "p": 0.245
+     "p": 0.24
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -140,7 +140,7 @@
     },
     {
      "name": "Oklahoma",
-     "p": 0.58
+     "p": 0.585
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -172,7 +172,7 @@
     },
     {
      "name": "Ole Miss",
-     "p": 0.465
+     "p": 0.475
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -204,7 +204,7 @@
     },
     {
      "name": "Florida",
-     "p": 0.57
+     "p": 0.575
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -216,11 +216,11 @@
    "teams": [
     {
      "name": "Kentucky",
-     "p": 0.605
+     "p": 0.615
     },
     {
      "name": "Penn St.",
-     "p": 0.395
+     "p": 0.385
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -232,11 +232,11 @@
    "teams": [
     {
      "name": "Louisville",
-     "p": 0.27
+     "p": 0.255
     },
     {
      "name": "Auburn",
-     "p": 0.735
+     "p": 0.745
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -284,7 +284,7 @@
     },
     {
      "name": "East Carolina",
-     "p": 0.16
+     "p": 0.165
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -296,7 +296,7 @@
    "teams": [
     {
      "name": "Duke",
-     "p": 0.3
+     "p": 0.295
     },
     {
      "name": "Arizona",
@@ -312,11 +312,11 @@
    "teams": [
     {
      "name": "Virginia Tech",
-     "p": 0.505
+     "p": 0.445
     },
     {
      "name": "Army",
-     "p": 0.495
+     "p": 0.555
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
