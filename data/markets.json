@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:21:09+00:00",
+ "updated": "2026-12-29T23:58:04+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -24,7 +24,7 @@
    "teams": [
     {
      "name": "South Dakota St.",
-     "p": 0.525
+     "p": 0.53
     },
     {
      "name": "Montana St.",
@@ -104,7 +104,7 @@
    "teams": [
     {
      "name": "Ohio",
-     "p": 0.225
+     "p": 0.235
     },
     {
      "name": "North Dakota St.",
@@ -124,7 +124,7 @@
     },
     {
      "name": "Louisiana Tech",
-     "p": 0.205
+     "p": 0.21
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -168,11 +168,11 @@
    "teams": [
     {
      "name": "USC",
-     "p": 0.405
+     "p": 0.395
     },
     {
      "name": "Ole Miss",
-     "p": 0.605
+     "p": 0.615
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -188,7 +188,7 @@
     },
     {
      "name": "SMU",
-     "p": 0.255
+     "p": 0.26
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -200,11 +200,11 @@
    "teams": [
     {
      "name": "Nebraska",
-     "p": 0.465
+     "p": 0.46
     },
     {
      "name": "Florida",
-     "p": 0.545
+     "p": 0.54
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -216,11 +216,11 @@
    "teams": [
     {
      "name": "Kentucky",
-     "p": 0.635
+     "p": 0.525
     },
     {
      "name": "Penn St.",
-     "p": 0.355
+     "p": 0.475
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -232,7 +232,7 @@
    "teams": [
     {
      "name": "Louisville",
-     "p": 0.195
+     "p": 0.185
     },
     {
      "name": "Auburn",
@@ -248,11 +248,11 @@
    "teams": [
     {
      "name": "Oregon",
-     "p": 0.645
+     "p": 0.675
     },
     {
      "name": "Houston",
-     "p": 0.355
+     "p": 0.335
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -264,27 +264,11 @@
    "teams": [
     {
      "name": "Oklahoma St.",
-     "p": 0.365
+     "p": 0.745
     },
     {
      "name": "Clemson",
-     "p": 0.635
-    }
-   ],
-   "url": "https://kalshi.com/markets/kxncaafgame"
-  },
-  {
-   "source": "Kalshi",
-   "title": "South Carolina wins",
-   "close": "2026-12-29T22:00:00Z",
-   "teams": [
-    {
-     "name": "South Carolina",
-     "p": 0.845
-    },
-    {
-     "name": "East Carolina",
-     "p": 0.155
+     "p": 0.255
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
