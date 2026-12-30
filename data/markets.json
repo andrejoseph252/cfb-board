@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:40:23+00:00",
+ "updated": "2026-12-30T12:22:15+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -72,11 +72,11 @@
    "teams": [
     {
      "name": "Georgia",
-     "p": 0.865
+     "p": 0.875
     },
     {
      "name": "BYU",
-     "p": 0.135
+     "p": 0.125
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -124,7 +124,7 @@
     },
     {
      "name": "Louisiana Tech",
-     "p": 0.22
+     "p": 0.215
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -136,7 +136,7 @@
    "teams": [
     {
      "name": "Wisconsin",
-     "p": 0.445
+     "p": 0.435
     },
     {
      "name": "Oklahoma",
@@ -152,7 +152,7 @@
    "teams": [
     {
      "name": "Missouri",
-     "p": 0.575
+     "p": 0.565
     },
     {
      "name": "Baylor",
@@ -204,7 +204,7 @@
     },
     {
      "name": "Florida",
-     "p": 0.545
+     "p": 0.555
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -216,11 +216,11 @@
    "teams": [
     {
      "name": "Kentucky",
-     "p": 0.525
+     "p": 0.535
     },
     {
      "name": "Penn St.",
-     "p": 0.475
+     "p": 0.465
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -232,27 +232,11 @@
    "teams": [
     {
      "name": "Louisville",
-     "p": 0.185
+     "p": 0.175
     },
     {
      "name": "Auburn",
-     "p": 0.815
-    }
-   ],
-   "url": "https://kalshi.com/markets/kxncaafgame"
-  },
-  {
-   "source": "Kalshi",
-   "title": "Oregon wins",
-   "close": "2026-12-30T05:00:00Z",
-   "teams": [
-    {
-     "name": "Oregon",
      "p": 0.825
-    },
-    {
-     "name": "Houston",
-     "p": 0.175
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
