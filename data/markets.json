@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-31T00:45:55+00:00",
+ "updated": "2026-12-31T07:29:32+00:00",
  "kalshi": [
-  {
-   "source": "Kalshi",
-   "title": "Utah wins",
-   "close": "2026-12-31T03:30:00Z",
-   "teams": [
-    {
-     "name": "Utah",
-     "p": 0.435
-    },
-    {
-     "name": "Miami (FL)",
-     "p": 0.565
-    }
-   ],
-   "url": "https://kalshi.com/markets/kxncaafgame"
-  },
   {
    "source": "Kalshi",
    "title": "South Dakota St. wins",
@@ -24,11 +8,11 @@
    "teams": [
     {
      "name": "South Dakota St.",
-     "p": 0.53
+     "p": 0.535
     },
     {
      "name": "Montana St.",
-     "p": 0.465
+     "p": 0.47
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -120,11 +104,11 @@
    "teams": [
     {
      "name": "Memphis",
-     "p": 0.785
+     "p": 0.805
     },
     {
      "name": "Louisiana Tech",
-     "p": 0.205
+     "p": 0.195
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -136,7 +120,7 @@
    "teams": [
     {
      "name": "Wisconsin",
-     "p": 0.435
+     "p": 0.425
     },
     {
      "name": "Oklahoma",
@@ -168,11 +152,11 @@
    "teams": [
     {
      "name": "USC",
-     "p": 0.395
+     "p": 0.385
     },
     {
      "name": "Ole Miss",
-     "p": 0.605
+     "p": 0.615
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -184,11 +168,11 @@
    "teams": [
     {
      "name": "UCLA",
-     "p": 0.745
+     "p": 0.765
     },
     {
      "name": "SMU",
-     "p": 0.255
+     "p": 0.235
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
