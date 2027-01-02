@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:18:53+00:00",
+ "updated": "2027-01-02T07:17:21+00:00",
  "kalshi": [
   {
    "source": "Kalshi",
@@ -8,11 +8,11 @@
    "teams": [
     {
      "name": "Utah",
-     "p": 0.33
+     "p": 0.345
     },
     {
      "name": "Notre Dame",
-     "p": 0.67
+     "p": 0.665
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -51,32 +51,16 @@
   },
   {
    "source": "Kalshi",
-   "title": "Georgia wins",
-   "close": "2027-01-02T00:00:00Z",
-   "teams": [
-    {
-     "name": "Georgia",
-     "p": 0.995
-    },
-    {
-     "name": "BYU",
-     "p": 0.005
-    }
-   ],
-   "url": "https://kalshi.com/markets/kxncaafgame"
-  },
-  {
-   "source": "Kalshi",
    "title": "LSU wins",
    "close": "2027-01-03T03:30:00Z",
    "teams": [
     {
      "name": "LSU",
-     "p": 0.705
+     "p": 0.685
     },
     {
      "name": "Iowa St.",
-     "p": 0.305
+     "p": 0.31
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -92,7 +76,7 @@
     },
     {
      "name": "North Dakota St.",
-     "p": 0.765
+     "p": 0.775
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -104,11 +88,11 @@
    "teams": [
     {
      "name": "Memphis",
-     "p": 0.805
+     "p": 0.825
     },
     {
      "name": "Louisiana Tech",
-     "p": 0.195
+     "p": 0.175
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
@@ -124,7 +108,7 @@
     },
     {
      "name": "Oklahoma",
-     "p": 0.525
+     "p": 0.535
     }
    ],
    "url": "https://kalshi.com/markets/kxncaafgame"
